@@ -1,0 +1,146 @@
+[
+  {
+    "category": "Basics",
+    "question": "What is Sa?",
+    "headline": "Sa is your reference note.",
+    "bodyLines": [
+      "Sa is the starting point of the sargam.",
+      "The other swaras are understood in relation to it.",
+      "Its pitch can vary from singer to singer.",
+      "Once you choose a comfortable Sa, keep it steady during practice."
+    ],
+    "followUpQuestions": ["Is Sa the same for everyone?", "How do I find my Sa?"],
+    "keywords": ["what is sa", "meaning of sa","sa"]
+  },
+  {
+    "category": "Basics",
+    "question": "Is Sa the same for everyone?",
+    "headline": "No. Sa is not a fixed pitch.",
+    "bodyLines": [
+      "Each singer or instrumentalist chooses a Sa that suits their voice or instrument.",
+      "What stays the same is the relationship between the swaras, not the exact pitch."
+    ],
+    "followUpQuestions": ["How do I find my Sa?", "What are the twelve swaras?"],
+    "keywords": ["same sa", "fixed pitch"]
+  },
+  {
+    "category": "Basics",
+    "question": "How do I find my Sa?",
+    "headline": "Choose a note you can sing comfortably.",
+    "bodyLines": [
+      "Sing a steady note in the comfortable middle of your range.",
+      "Check that you can reach a few notes below and above it without strain.",
+      "A teacher can help you confirm your choice."
+    ],
+    "followUpQuestions": ["What is Sa?", "What are the twelve swaras?"],
+    "keywords": ["find my sa", "choose my sa", "my sa"]
+  },
+  {
+    "category": "Swaras",
+    "question": "What are the twelve swaras?",
+    "headline": "Seven swaras, twelve positions.",
+    "bodyLines": [
+      "The seven shuddha (natural) swaras are Sa, Re, Ga, Ma, Pa, Dha and Ni.",
+      "Re, Ga, Dha and Ni also have komal (flat) forms.",
+      "Ma also has a tivra (sharp) form.",
+      "That gives twelve positions in an octave."
+    ],
+    "followUpQuestions": ["What are komal and tivra swaras?", "What are achal swaras?"],
+    "keywords": ["twelve swaras", "12 swaras", "how many swaras", "swaras"]
+  },
+  {
+    "category": "Swaras",
+    "question": "What are komal and tivra swaras?",
+    "headline": "Komal is flat, tivra is sharp.",
+    "bodyLines": [
+      "Komal means soft: roughly a semitone lower than the shuddha form.",
+      "Tivra means sharp: roughly a semitone higher than the shuddha form.",
+      "Only Re, Ga, Dha and Ni have komal forms. Only Ma has a tivra form."
+    ],
+    "followUpQuestions": ["What are achal swaras?", "What are the twelve swaras?"],
+    "keywords": ["komal", "tivra", "flat", "sharp"]
+  },
+  {
+    "category": "Swaras",
+    "question": "What are achal swaras?",
+    "headline": "Sa and Pa are achal.",
+    "bodyLines": [
+      "Achal means unmoving.",
+      "Sa and Pa have only one form each, with no komal or tivra version."
+    ],
+    "followUpQuestions": ["What are komal and tivra swaras?", "What is Sa?"],
+    "keywords": ["achal"]
+  },
+  {
+    "category": "Alankars",
+    "question": "What is an Alankar?",
+    "headline": "An alankar is a pattern of swaras.",
+    "bodyLines": [
+      "The word means ornament.",
+      "Alankars are practice exercises that move up and down the notes in set patterns.",
+      "They build pitch accuracy, control and fluency."
+    ],
+    "followUpQuestions": ["What is a simple alankar to start with?", "How should I practise alankars?"],
+    "keywords": ["alankar", "palta"]
+  },
+  {
+    "category": "Alankars",
+    "question": "What is a simple alankar to start with?",
+    "headline": "Start with plain ascent and descent.",
+    "bodyLines": [
+      "Ascending: Sa Re Ga Ma Pa Dha Ni Sa'",
+      "Descending: Sa' Ni Dha Pa Ma Ga Re Sa",
+      "Sa' means the upper Sa. Your teacher's collection may differ."
+    ],
+    "followUpQuestions": ["How should I practise alankars?", "What is an Alankar?"],
+    "keywords": ["simple alankar", "first alankar", "alankar example"]
+  },
+  {
+    "category": "Alankars",
+    "question": "How should I practise alankars?",
+    "headline": "Slowly, steadily and against a drone.",
+    "bodyLines": [
+      "Set your Sa and play a tanpura or drone.",
+      "Begin slowly and keep each swara in tune before speeding up.",
+      "Sing each pattern ascending, then descending."
+    ],
+    "followUpQuestions": ["What is an Alankar?", "What is a simple alankar to start with?"],
+    "keywords": ["practise alankar", "practice alankar", "how to practise", "how to practice"]
+  },
+  {
+    "category": "Raags",
+    "question": "What is a raag?",
+    "headline": "A raag is a melodic framework.",
+    "bodyLines": [
+      "It is more than a set of notes.",
+      "A raag has characteristic phrases and swaras that are emphasised or avoided.",
+      "Each raag is traditionally linked to a mood and often a time of day."
+    ],
+    "followUpQuestions": ["What are aaroh and avaroh?", "What is Raag Yaman?"],
+    "keywords": ["raag", "raga"]
+  },
+  {
+    "category": "Raags",
+    "question": "What are aaroh and avaroh?",
+    "headline": "Aaroh is ascent. Avaroh is descent.",
+    "bodyLines": [
+      "Aaroh lists the swaras of a raag as they go up.",
+      "Avaroh lists them as they come down.",
+      "The two can differ: some raags skip a swara in one direction."
+    ],
+    "followUpQuestions": ["What is Raag Yaman?", "What is a raag?"],
+    "keywords": ["aaroh", "avaroh"]
+  },
+  {
+    "category": "Raags",
+    "question": "What is Raag Yaman?",
+    "headline": "Yaman is a classic evening raag.",
+    "bodyLines": [
+      "It uses tivra Ma and otherwise shuddha swaras.",
+      "It belongs to the Kalyan thaat and is traditionally sung in the evening.",
+      "Details can vary between gharanas and teachers."
+    ],
+    "followUpQuestions": ["What are aaroh and avaroh?", "What are komal and tivra swaras?"],
+    "keywords": ["yaman"]
+  }
+]
